@@ -4,6 +4,12 @@ Changes sit under Unreleased until a build is released; the release then gives t
 
 ## [Unreleased]
 
+## [1.0.10] - 2026-12-02
+
+### Added
+- Copy button and a per-block language picker on every fenced code block in Preview. The language defaults to whatever the fence declares (or is detected automatically when it does not say); picking another one re-highlights just that block.
+- A Microsoft Store (MSIX) and MSI-installer channel alongside the existing NSIS installer; the MSI's license screen uses a plain-text copy of the license (the original has a couple of emoji WiX's installer tooling cannot display).
+
 ## [1.0.9] - 2026-10-27
 
 ### Changed
